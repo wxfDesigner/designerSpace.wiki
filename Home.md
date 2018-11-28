@@ -1,1 +1,1 @@
-This my demo of springboot,which include mongodb redis mybatis mysql springcloud for springboot,please check demo codes for detail.
+This my demo of springboot,which include mongodb redis mybatis mysql springcloud for springboot,please check demo codes for detail.the springboot is simple framework very much, easy to develop,easy to study,easy to use,it is all easy.
